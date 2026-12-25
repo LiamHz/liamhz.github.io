@@ -1,0 +1,128 @@
+[
+{"id":"spider-verse","title":"Spider-Verse boards and keyframes","by":"Alberto Mielgo","study":1,"url":"http://www.albertomielgo.com/spiderverse","link":"albertomielgo.com","tiles":["mielgo","sv-1","sv-2","sv-3"],"r":[1200,476],"film":{"film":"311716775","poster":"w:mielgo","label":"Play the animatic, 7:03"},"blocks":[
+ {"t":["My main intention was to explore the language of comics and cinema and merge them together."],"big":1},
+ {"row":["w:sv-3","w:sv-1"]},
+ {"img":"w:sv-2","t":["As you can see the 3 versions are very different in tone. It was early and I was not too sure yet what would be the final mood of this film yet."]},
+ {"row":["mg-01"]},
+ {"row":["mg-03","mg-06"]},
+ {"img":"mg-18","flip":1,"t":["My main goal at first was to explore the world, the comics, the past of Spiderman, the cinematography, the language, the style, the possibilities. To set the most amazing thing ever, basically."]},
+ {"row":["mg-07"]},
+ {"row":["mg-17","mg-13","mg-19"]},
+ {"row":["mg-00","mg-04"]},
+ {"img":"mg-21","t":["I know so well that this film hasn´t been easy. Was not easy when I was there, was not easy when I left. More than 100 minutes of animation are a lot of minutes.","And the film preserves the most important part: To create something different from what we generally see in mainstream animation."]},
+ {"row":["mg-24","mg-28","mg-20"]},
+ {"row":["mg-02","mg-08"]},
+ {"t":["A film, same a life, has many possible futures. The movie in fact talks about dimensions. The film I imagined happily lives in another dimension."],"big":1}
+]},
+{"id":"rise","title":"RISE, concepts to final boards","by":"Ninoc Studio, 2018","study":1,"url":"https://ninocstudio.com/rise/","link":"ninocstudio.com","tiles":["rise","rise-2","rise-3"],"r":[1200,1112],"film":{"film":"673726287","poster":"w:rise","label":"Play boards against final, 3:22"},"blocks":[
+ {"t":["RISE is the 2018 trailer for League of Legends World Championship. During our time at FORTICHE we had the chance to work very closely with the directors and RIOT Games on this video, from the early script to concept art, all the way to the final delivery of the final storyboards/animatic."]},
+ {"row":["rise-c09"]},
+ {"row":["rise-k01","rise-k02"]},
+ {"img":"rise-c02","t":["Reaching the peak takes more than skill. Only those with the ambition to RISE above all others will know its height."]},
+ {"row":["rise-k04"]},
+ {"row":["rise-c04","rise-c05"]},
+ {"row":["rise-k07","rise-k03"]},
+ {"row":["rise-c10"]},
+ {"row":["rise-k08","rise-k09"]},
+ {"row":["w:rise-2","w:rise-3"]},
+ {"row":["rise-c08"]}
+]},
+{"id":"one-more","title":"One More","by":"Ninoc Studio, 2024","study":1,"url":"https://vimeo.com/1008058256","link":"vimeo.com","tiles":["onemore"],"r":[1200,508],"film":{"film":"1008058256","poster":"w:onemore","label":"Play the animatic, 3:23"},"blocks":[
+]},
+{"id":"last-shot","title":"Last Shot","by":"CRCR and Wizz for VALORANT, 2025","study":1,"url":"https://www.ericmargusity.com/project/last-shot-ft-templuv-347aidan","link":"ericmargusity.com","tiles":["ls-1","ls-2","ls-3"],"r":[1200,506],"blocks":[
+ {"t":["The Clutch isn't just about playing better, or hitting impossible shots. The Clutch is about finding the willpower to dig deep when all is lost, to push anyway, to evolve in real-time, and to show up for your team."],"cite":"Eric Margusity, Riot Games"},
+ {"row":["ls-10","ls-07"]},
+ {"row":["ls-01"]},
+ {"img":"ls-04","flip":1,"list":["Motivation","Execution of the Plan","The Plan Falls Apart","All is Lost","Enemy Pressure","Stroke of Luck","Survival","Winnable","Enraged","Clear Comms","The Final Duel","Victory"],"t":["We broke “The Anatomy of a Clutch” into twelve steps, each targeting a specific experience of what it's like to be in the shoes of a player pulling off the impossible."]},
+ {"row":["ls-02"]},
+ {"row":["ls-03","ls-05"]},
+ {"row":["ls-09","ls-11"]},
+ {"row":["w:ls-3","ls-06"]},
+ {"row":["w:ls-2"]}
+]},
+{"id":"ego","title":"EGO, Why We Fight","by":"Brunch Studio for VALORANT, 2025","study":1,"url":"https://www.youtube.com/watch?v=jAj_nbWYb7g","link":"youtube.com","tiles":["ego-1","ego-3"],"r":[1200,502],"blocks":[
+ {"t":["For love. For redemption. For remembrance. For life. When one of the Valorant agents is gravely injured on the field, the crisis reveals both the team's internal conflicts and how the agents are united in their determination."],"cite":"Annecy Festival"},
+ {"row":["w:ego-3"]},
+ {"img":"ego-f2","t":["This sequence was developed with weight and gravitas in mind. Revealing Brimstone's trauma and vulnerabilities in a short sequence, it needed to be treated with pacing and care."],"cite":"Brunch Studio"},
+ {"t":["Phoenix's school scene was the emotional core of Ego's story and Quentin's concept art drove the project from day one."],"cite":"Brunch Studio"}
+]},
+{"id":"pick-your-poison","title":"Pick Your Poison","by":"Ninoc Studio, 2026","study":1,"url":"https://ninocstudio.com/pick-your-poison/","link":"ninocstudio.com","tiles":["pyp-2"],"r":[1200,671],"blocks":[
+ {"t":["At Ninoc, bringing worlds to life through drawing is our raison d'être, and 2D remains our playground of choice. Ninoc handled the direction, storyboard, and final compositing."]},
+ {"row":["pyp-k2"]},
+ {"row":["pyp-k1","pyp-k4"]},
+ {"img":"pyp-k5","t":["For us, the animatic is the most essential phase of any project. The rhythm, shot structure, camera movements, acting intentions, and transitions are all defined at that stage.","Once approved, the animatic becomes the blueprint for the final edit, sometimes down to the exact frame."],"cite":"Ninoc, in 3DVF"},
+ {"row":["pyp-m1"]},
+ {"row":["pyp-m3","pyp-m4"]},
+ {"img":"pyp-k3","flip":1,"t":["The mood boards combined live concerts, fashion photography, punk culture, 2000s alternative rock, contemporary illustration, and a wide range of references drawn from both film and animation."],"cite":"Ninoc, in 3DVF"},
+ {"row":["pyp-c1"]},
+ {"row":["pyp-m2","pyp-m6"]},
+ {"row":["pyp-f1","pyp-f3"]}
+]},
+{"id":"rat-chase","title":"Rat chase","by":"Liam Hinzman, October 2023","tiles":["l-rat"],"r":[640,356],"hero":"rat-04","blocks":[
+ {"row":["rat-01","rat-02","rat-03"]},
+ {"row":["rat-05","rat-06"]},
+ {"row":["rat-07"]},
+ {"row":["rat-08","rat-09","rat-10"]},
+ {"row":["rat-11","rat-12"]}
+]},
+{"id":"boarding-dialogue","title":"Boarding dialogue","by":"Liam Hinzman, spring 2023","tiles":["l-dialogue"],"r":[1280,720],"blocks":[
+ {"t":["Finished Andy Cung's intro to storyboarding class. The final assignment was to board a comedy dialogue scene. I need to get better at drawing characters on model, but I'm so happy with how much I learned in 8 weeks."],"cite":"May"},
+ {"img":"tony-06","script":[["Teeny Tiny Tony","I need my pizza cutter! I got hundreds of pizzas to cut up in ten minutes before the Mayor arrives."],["Alia","I don't have it."]]},
+ {"img":"tony-18","flip":1,"script":[["Teeny Tiny Tony","I gave it to you a minute ago!"],["Alia","A lot can happen in a minute."]]},
+ {"row":["tony-24"]},
+ {"img":"tony-27","script":[["Teeny Tiny Tony","Where is my pizza cutter?"],["Alia","I don't remember!"]]},
+ {"img":"tony-38","flip":1,"script":[["Teeny Tiny Tony","I'm gonna start reading your pages out loud. If you don't start remembering."],["Alia","You wouldn't--"]]},
+ {"img":"tony-45","script":[["Teeny Tiny Tony","Dear Journal. Today is a beautiful day--"]]},
+ {"row":["tony-58"]},
+ {"t":["Completed the first half of a course taught by Andy Cung: Intro to Storyboarding for Animation. After a few weeks of assignments I feel comfortable with boarding dialogue scenes in multi-cam scenes (“sitcom style” flat staging). Really happy with how my character acting, blocking, and camera shot choices have improved over the month."],"cite":"April"},
+ {"row":["v:v-mercy"]},
+ {"row":["mercy-05","mercy-11","mercy-28"]},
+ {"row":["mercy-41","mercy-57"]},
+ {"img":"gesture","t":["Worked through Andy Cung's gesture drawing for storyboarding class -- it was good to learn how to show a lot about the figure in just a few lines."],"cite":"March"}
+]},
+{"id":"figures","title":"Figures, hands and heads","by":"Liam Hinzman, 2023","tiles":["l-runner"],"r":[1,1],"blocks":[
+ {"t":["I improved so much this month! Feeling really happy with the art I'm making.","Started a fundamentals class with TB Choi (character designer for Valorant). I thought this'd be an intro level course, but half of my classmates are Twitter art celebrities. Most of my improvement from this class came from pulling all nighters to try and keep up with the other students."],"cite":"June"},
+ {"row":["hands","heads"]},
+ {"img":"clothed","t":["The past year, I often felt a bit insecure telling others that I left tech to pursue art, when my level of skill wasn't great.","After this month, I feel very confident in who I am and want to become."],"cite":"June"},
+ {"img":"anatomy","flip":1,"t":["Finished most of the figure drawing course by Michael Hampton. I understand muscle anatomy now :)"],"cite":"May"},
+ {"row":["hfig","hheads"]},
+ {"img":"trees","t":["I also started a foundation sketching course with Charles Lin. He's the best teacher I've had so far, good vibes and great at lecturing and giving feedback. I'm finally getting a handle on the fundamentals of art!"],"cite":"May"},
+ {"row":["fish","stylized"]},
+ {"row":["asl"]},
+ {"img":"mheads","flip":1,"t":["Every morning this month I spent 3 hours doing timed (1 to 10 minute) figure drawing at the Art Students League of New York.","This was my first time taking an in-person art class. Being around other people who had the same goals as me is incredibly motivating."],"cite":"March"}
+]},
+{"id":"expressions","title":"Expressions","by":"Liam Hinzman, 2023","tiles":["l-faker"],"r":[1,1],"blocks":[
+ {"row":["expr","expr0"]},
+ {"img":"heads","t":["I also reviewed drawing heads for the first time in a year."],"cite":"March"}
+]},
+{"id":"sheridan-portfolio","title":"Sheridan portfolio","by":"Liam Hinzman, February 2023","tiles":["l-forest"],"r":[1200,719],"blocks":[
+ {"t":["After 6 months and 350+ hours, I finally finished my art portfolio application for animation at Sheridan.","This is the hardest I've ever worked on a project. Many late nights, abused caffeine for the first time, and accidentally lost a few pounds."],"cite":"February"},
+ {"row":["interior"]},
+ {"row":["turn"]},
+ {"img":"lineup","t":["“If you need some last minute motivation, look at the drawings you made when you started studying with me in October -- you're one of the most driven, hard working, and improved students I've ever worked with.”"],"cite":"From my art teacher"},
+ {"row":["v:v-walk","exterior0"]},
+ {"img":"sil","flip":1,"t":["I need to create portfolio pieces for life drawing, hand anatomy, character design, storyboards, animation, interior and exterior layouts, and 5 personal pieces.","For all of these areas I'm not quite where I need to be, so I'm working as hard as I can to improve quickly, but to be honest I'm feeling a bit stretched thin."],"cite":"January"},
+ {"row":["struct","turn0"]},
+ {"row":["ext1","room"]},
+ {"img":"subway","t":["Every day I'm drawing at the library from 10am to 8pm. Lord give me the strength to finish this project."],"cite":"January"},
+ {"img":"fantasy","flip":1,"t":["The fantasy characters are ones I designed back in October, but this time I tried working with color for the first time. Really pleased with how good they look despite only being colored with flats, shadows, and highlights."],"cite":"December 2022"}
+]},
+{"id":"3d","title":"Vi vs. chemtanks, and other 3D","by":"Liam Hinzman","tiles":["l-vi"],"r":[1,1],"blocks":[
+ {"t":["Writing screenplays and making 3D animated music videos and short films. Working on replicating the look of Arcane with Blender, Nuke, and digital painting. Studying previs and layout."],"cite":"From liamhz.com"},
+ {"row":["v:v-coin","v:v-worm"]}
+]},
+{"id":"series-d","title":"Series D launch video","by":"Liam Hinzman for Exa, December 2026","url":"https://x.com/ExaAILabs/status/2130699553318089100","link":"x.com","tiles":["x-earth","x-garbage"],"r":[1280,720],"blocks":[
+ {"t":["A machine with imperfect information makes imperfect decisions."],"big":1},
+ {"row":["d-02","w:x-garbage"]},
+ {"t":["These minds of metal and lightning need more than the web."],"big":1},
+ {"row":["d-17","d-18"]},
+ {"launch":"series-d"},
+ {"row":["d-23","d-26"]},
+ {"row":["d-31","d-39"]}
+]},
+{"id":"snapshot","title":"Snapshot launch video","by":"Liam Hinzman for Exa, December 2026","url":"https://x.com/ExaAILabs/status/2135465028761583986","link":"x.com","tiles":["x-sphere"],"r":[1280,720],"blocks":[
+ {"row":["s-01","s-02","s-03"]},
+ {"launch":"snapshot"},
+ {"row":["s-10","s-11"]}
+]}
+]

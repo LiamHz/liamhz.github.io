@@ -1,0 +1,348 @@
+[
+ {
+  "img": "mielgo",
+  "r": [
+   1200,
+   476
+  ],
+  "span": 2,
+  "title": "Spider-Verse animatic",
+  "by": "Alberto Mielgo",
+  "vimeo": "311716775",
+  "url": "https://vimeo.com/311716775",
+  "hue": 0.03
+ },
+ {
+  "img": "onemore",
+  "r": [
+   1200,
+   508
+  ],
+  "span": 2,
+  "title": "One More, animatic",
+  "by": "Studio Ninoc",
+  "vimeo": "1008058256",
+  "url": "https://vimeo.com/1008058256",
+  "hue": 2.565
+ },
+ {
+  "post": "how-to-recruit",
+  "r": [
+   4,
+   5
+  ],
+  "hue": 0.06
+ },
+ {
+  "img": "l-rat",
+  "r": [
+   640,
+   356
+  ],
+  "title": "Rat chase, played from its boards",
+  "by": "Liam Hinzman, 2023",
+  "mine": 1,
+  "flip": "l-rat-flip",
+  "span": 2,
+  "hue": 2.907
+ },
+ {
+  "img": "sv-3",
+  "r": [
+   1200,
+   502
+  ],
+  "title": "Into the Spider-Verse, previs",
+  "by": "Sony, 2018",
+  "url": "https://www.youtube.com/watch?v=t8DkEyidz9c",
+  "hue": 0.052
+ },
+ {
+  "img": "ls-1",
+  "r": [
+   1164,
+   538
+  ],
+  "title": "Last Shot",
+  "by": "VALORANT, 2025",
+  "url": "https://www.youtube.com/watch?v=cLx3tyzht3Y",
+  "hue": 0.701
+ },
+ {
+  "post": "dramatic-scenes",
+  "r": [
+   4,
+   5
+  ],
+  "hue": 0.12
+ },
+ {
+  "img": "rise",
+  "r": [
+   1200,
+   1112
+  ],
+  "title": "RISE, boards to final",
+  "by": "Studio Ninoc",
+  "vimeo": "673726287",
+  "url": "https://vimeo.com/673726287",
+  "hue": 2.355
+ },
+ {
+  "post": "fight-scene",
+  "r": [
+   4,
+   5
+  ],
+  "hue": 2.6
+ },
+ {
+  "score": 1,
+  "r": [
+   4,
+   5
+  ],
+  "title": "The Prince",
+  "by": "Madeon",
+  "hue": 0.02
+ },
+ {
+  "vid": "l-dialogue",
+  "r": [
+   1280,
+   720
+  ],
+  "title": "Dialogue scene, animatic",
+  "by": "Liam Hinzman, 2023",
+  "mine": 1,
+  "hue": 2.855
+ },
+ {
+  "img": "l-runner",
+  "r": [
+   1,
+   1
+  ],
+  "title": "Running figure",
+  "by": "Liam Hinzman, 2023",
+  "mine": 1,
+  "hue": 2.777
+ },
+ {
+  "img": "ls-2",
+  "r": [
+   1200,
+   506
+  ],
+  "span": 2,
+  "title": "Last Shot",
+  "by": "VALORANT, 2025",
+  "url": "https://www.youtube.com/watch?v=cLx3tyzht3Y",
+  "hue": 0.135
+ },
+ {
+  "img": "ego-3",
+  "r": [
+   1200,
+   502
+  ],
+  "title": "EGO",
+  "by": "VALORANT",
+  "url": "https://www.youtube.com/watch?v=jAj_nbWYb7g",
+  "hue": 0.059
+ },
+ {
+  "glyph": "squares",
+  "src": "sv-3",
+  "r": [
+   1200,
+   900
+  ],
+  "title": "Spider-Verse frame, as squares",
+  "hue": 0.05
+ },
+ {
+  "img": "sv-1",
+  "r": [
+   1200,
+   500
+  ],
+  "title": "Into the Spider-Verse, previs",
+  "by": "Sony, 2018",
+  "url": "https://www.youtube.com/watch?v=t8DkEyidz9c",
+  "hue": 2.797
+ },
+ {
+  "img": "sv-2",
+  "r": [
+   1200,
+   500
+  ],
+  "span": 2,
+  "title": "Into the Spider-Verse, previs",
+  "by": "Sony, 2018",
+  "url": "https://www.youtube.com/watch?v=t8DkEyidz9c",
+  "hue": 2.862
+ },
+ {
+  "post": "point-of-view",
+  "r": [
+   4,
+   5
+  ],
+  "hue": 2.05
+ },
+ {
+  "vid": "x-earth",
+  "r": [
+   1280,
+   720
+  ],
+  "title": "Series D launch video",
+  "by": "Liam Hinzman for Exa",
+  "mine": 1,
+  "url": "https://x.com/ExaAILabs/status/2130699553318089100",
+  "hue": 0.671
+ },
+ {
+  "img": "rise-2",
+  "r": [
+   1200,
+   508
+  ],
+  "title": "RISE",
+  "by": "League of Legends, 2018",
+  "url": "https://www.youtube.com/watch?v=WruNtmT32gg",
+  "hue": 2.33
+ },
+ {
+  "img": "j-milk",
+  "r": [
+   1200,
+   675
+  ],
+  "title": "How to approach dramatic scenes",
+  "by": "Joscha van Deijk",
+  "url": "https://storystruggles.blogspot.com/2024/06/how-to-approach-dramatic-scenes-theres.html",
+  "hue": 2.851
+ },
+ {
+  "vid": "l-vi",
+  "r": [
+   1,
+   1
+  ],
+  "title": "Vi vs. chemtanks, layout pass",
+  "by": "Liam Hinzman",
+  "mine": 1,
+  "hue": 2.446
+ },
+ {
+  "img": "pyp-2",
+  "r": [
+   1200,
+   671
+  ],
+  "title": "Pick Your Poison",
+  "by": "Studio Ninoc",
+  "url": "https://www.youtube.com/watch?v=8EHM-jRZyy0",
+  "hue": 0.861
+ },
+ {
+  "img": "l-forest",
+  "r": [
+   1200,
+   719
+  ],
+  "span": 2,
+  "title": "Exterior layout",
+  "by": "Liam Hinzman, 2023",
+  "mine": 1,
+  "hue": 2.309
+ },
+ {
+  "img": "ego-1",
+  "r": [
+   1200,
+   502
+  ],
+  "title": "EGO",
+  "by": "VALORANT",
+  "url": "https://www.youtube.com/watch?v=jAj_nbWYb7g",
+  "hue": 0.745
+ },
+ {
+  "post": "long-range-career-advice",
+  "r": [
+   4,
+   5
+  ],
+  "hue": 2.0
+ },
+ {
+  "vid": "x-sphere",
+  "r": [
+   1280,
+   720
+  ],
+  "title": "Snapshot launch video",
+  "by": "Liam Hinzman for Exa",
+  "mine": 1,
+  "url": "https://x.com/ExaAILabs/status/2135465028761583986",
+  "hue": 0.729
+ },
+ {
+  "img": "rise-3",
+  "r": [
+   1200,
+   508
+  ],
+  "title": "RISE",
+  "by": "League of Legends, 2018",
+  "url": "https://www.youtube.com/watch?v=WruNtmT32gg",
+  "hue": 2.26
+ },
+ {
+  "img": "l-faker",
+  "r": [
+   1,
+   1
+  ],
+  "title": "Faker, expressions",
+  "by": "Liam Hinzman",
+  "mine": 1,
+  "hue": 2.803
+ },
+ {
+  "img": "ls-3",
+  "r": [
+   1200,
+   506
+  ],
+  "title": "Last Shot",
+  "by": "VALORANT, 2025",
+  "url": "https://www.youtube.com/watch?v=cLx3tyzht3Y",
+  "hue": 0.97
+ },
+ {
+  "glyph": "zebra",
+  "r": [
+   1200,
+   620
+  ],
+  "title": "Pattern",
+  "hue": 1.99
+ },
+ {
+  "vid": "x-garbage",
+  "r": [
+   1280,
+   720
+  ],
+  "title": "Series D launch video",
+  "by": "Liam Hinzman for Exa",
+  "mine": 1,
+  "url": "https://x.com/ExaAILabs/status/2130699553318089100",
+  "hue": 2.508
+ }
+]
