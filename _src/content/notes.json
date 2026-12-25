@@ -1,0 +1,165 @@
+[
+ {
+  "before": "fight-scene",
+  "r": [
+   1,
+   1
+  ],
+  "title": "leaving tech",
+  "blocks": [
+   {
+    "t": "I've known that I wanted to leave for some time now, but being able to point towards what you want more of in the world is much better than complaining.",
+    "read": "leaving-tech"
+   },
+   {
+    "color": 1
+   },
+   {
+    "t": "I'm 20 years old, and if the rest of my 20s went by in a blur of startups and ever increasing salary -- I'd feel like I had wasted my potential.",
+    "read": "leaving-tech"
+   },
+   {
+    "t": "I want to create animated films, comics, and stories that are refreshing -- that inspire people to change their life for the better, or that just bring a smile to their face.",
+    "read": "leaving-tech"
+   }
+  ]
+ },
+ {
+  "before": "ls-2",
+  "r": [
+   1,
+   1
+  ],
+  "title": "learning to draw",
+  "blocks": [
+   {
+    "t": "Every day I'm drawing at the library from 10am to 8pm. Lord give me the strength to finish this project.",
+    "read": "updates"
+   },
+   {
+    "art": "figures",
+    "k": "hands"
+   },
+   {
+    "art": "sheridan-portfolio",
+    "k": "turn"
+   },
+   {
+    "t": "I understand muscle anatomy now :)",
+    "read": "updates"
+   }
+  ]
+ },
+ {
+  "before": "sv-2",
+  "r": [
+   1,
+   1
+  ],
+  "title": "making films",
+  "blocks": [
+   {
+    "t": "If someone were to ask me what the most important thing is when creating a new animated work, my answer would be that you first have to know what you want to say with it.",
+    "read": "miyazaki"
+   },
+   {
+    "t": "I read Phillip Glass' memoir and was struck by how he worked day jobs for 21 years before being able to make a living off music. Despite this, music was his driving goal and identity the whole time.",
+    "read": "updates"
+   },
+   {
+    "t": "In reality, once you enter this industry, technique can be mastered very quickly.",
+    "read": "miyazaki"
+   },
+   {
+    "t": "Even while surrounded by a flood of lifeless mediocre art, we still need to drink a good glass of water once in while.",
+    "read": "leaving-tech"
+   }
+  ]
+ },
+ {
+  "before": "l-vi",
+  "r": [
+   1,
+   1
+  ],
+  "title": "older posts",
+  "blocks": [
+   {
+    "page": "leaving-tech-to-pursue-art",
+    "h": "Why I Left Tech to Pursue Art",
+    "t": "Today, I left my job at a tech startup to study art full time."
+   },
+   {
+    "page": "vulkan-fundamentals",
+    "h": "Why Rendering a Triangle is Complicated",
+    "t": "Last week, my dad was asking me why I was proud of this triangle on my laptop."
+   },
+   {
+    "page": "quotes-from-starting-point",
+    "h": "Miyazaki quotes from Starting Point",
+    "t": "It is easy to be a cog once you get used to it."
+   },
+   {
+    "page": "art-home-school",
+    "h": "Art Home School",
+    "t": "\"Art home school\" is my plan / process / syllabus for learning art at home, in a focused and structured manner, while working a full-time job in a non-art industry."
+   }
+  ]
+ },
+ {
+  "before": "x-sphere",
+  "r": [
+   1,
+   1
+  ],
+  "title": "small things",
+  "blocks": [
+   {
+    "t": "Slept on cardboard for a few nights at my new apartment.",
+    "read": "small-things"
+   },
+   {
+    "t": "I'll never forget when Guma stole Baron in Game 5, and we all erupted in incoherent yelling.",
+    "read": "small-things"
+   },
+   {
+    "art": "sheridan-portfolio",
+    "k": "subway"
+   },
+   {
+    "t": "Tried \"The End\" hot sauce, and its six million scovilles (the world's hottest pepper, california reapers, are two million) had me feeling like I had looked death in the eyes for 5 minutes straight.",
+    "read": "small-things"
+   }
+  ]
+ },
+ {
+  "before": "ego-1",
+  "r": [
+   1,
+   1
+  ],
+  "title": "quotes that shaped me",
+  "blocks": [
+   {
+    "h": "Randy Pausch",
+    "t": "When you're screwing up and nobody says anything to you anymore, that means they've given up on you.",
+    "read": "quotes"
+   },
+   {
+    "h": "Paul Graham",
+    "t": "You can always portray a very abstract statement as a vapid truism. I don't want to fall into this trap, so when I see a very abstract statement, I actively seek out its novel implications.",
+    "read": "quotes"
+   },
+   {
+    "h": "George Ainslie",
+    "t": "Hyperbolic discounting suggests a workable rationale for choosing according to principle... Insofar as you interpret your current choice as information predicting your own future choices between similar rewards, the incentives bearing on your current choice will to some extent include the bundle of future rewards that this choice predicts.",
+    "read": "quotes"
+   },
+   {
+    "h": "Robert M. Pirsig",
+    "t": "To the untrained eye ego-climbing and selfless climbing may appear identical. Both kinds of climbers place one foot in front of the other. Both breathe in and out at the same rate. Both stop when tired. Both go forward when rested. But what a difference!",
+    "read": "quotes"
+   }
+  ]
+ }
+]
